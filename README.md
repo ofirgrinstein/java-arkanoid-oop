@@ -1,5 +1,7 @@
 # Java Arkanoid OOP
 
+[![Compile](https://github.com/ofirgrinstein/java-arkanoid-oop/actions/workflows/compile.yml/badge.svg)](https://github.com/ofirgrinstein/java-arkanoid-oop/actions/workflows/compile.yml)
+
 A Java Arkanoid game developed as an object-oriented programming course project.
 
 The project demonstrates game-loop architecture, collision detection, animation, event handling, interfaces, polymorphism, and modular design.
