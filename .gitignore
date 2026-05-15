@@ -1,0 +1,12 @@
+bin/
+*.class
+*.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+Thumbs.db
+Desktop.ini
