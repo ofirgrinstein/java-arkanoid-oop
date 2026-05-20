@@ -1,4 +1,3 @@
-// 322659285 Ofir Grinstein
 package sprites;
 
 import biuoop.DrawSurface;
@@ -190,5 +189,3 @@ public class Block implements Collidable, Sprite, HitNotifier {
         return this.color.equals(ball.getColor());
     }
 }
-
-

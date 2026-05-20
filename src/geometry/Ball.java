@@ -1,4 +1,3 @@
-// 322659285 Ofir Grinstein
 package geometry;
 
 import biuoop.DrawSurface;
@@ -284,4 +283,3 @@ public class Ball implements Sprite {
         game.removeSprite(this);
     }
 }
-

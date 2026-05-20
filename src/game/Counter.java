@@ -1,4 +1,3 @@
-// Ofir Grinstein 322659285
 package game;
 
 /**

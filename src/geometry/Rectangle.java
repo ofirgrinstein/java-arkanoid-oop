@@ -1,4 +1,3 @@
-// 322659285 Ofir Grinstein
 package geometry;
 
 import java.util.ArrayList;
@@ -92,5 +91,3 @@ public class Rectangle {
         return intersectionPoints;
     }
 }
-
-

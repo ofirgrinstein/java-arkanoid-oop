@@ -1,4 +1,3 @@
-// 322659285 Ofir Grinstein
 package geometry;
 
 /**
